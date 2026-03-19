@@ -1,6 +1,8 @@
 #ifndef SEGMENTO
 #define SEGMENTO
 
+#include <cmath>
+
 #include "Practica.h"
 
 class Segmento
@@ -18,7 +20,7 @@ public:
     Coordenada getS2();
     ~Segmento();
 
-    int largoSegmento();
+    double largoSegmento();
 };
 
 #endif

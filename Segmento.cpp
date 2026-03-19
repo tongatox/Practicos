@@ -26,7 +26,13 @@ Segmento::~Segmento(){
 
 }
 //Calcula lo largo de un segmento.
-int Segmento::largoSegmento(){
+double Segmento::largoSegmento(){
+    
+    int a = 0, b = 0;
 
+    a = ((s1.getX() * s1.getX()) - (2*s1.getX()*s2.getX()) + (s2.getX() * s2.getX()));
+    b = ((s1.getY() * s1.getY()) - (2*s1.getY()*s2.getY()) + (s2.getY() * s2.getY()));
+
+    return sqrt(static_cast<double>(a + b));
 
 }

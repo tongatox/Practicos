@@ -7,20 +7,15 @@ using namespace std;
 int main()
 {
 
-    int x = 0, y = 0;
+    int x = 5, y = 5 , a = 10, b = 10;
+ 
+    Coordenada C1(x, y); 
+    Coordenada C2(a, b);
 
-    cout << "Ingrese la primera coordenada: " << endl;  
-    cin >> x;
-    cout << "Ingrese la segunda coordenada: " << endl;
-    cin >> y;
+    Segmento S1(C1, C2);
 
-    
-    
-    Coordenada *C1 = new Coordenada(x, y); 
 
-    cout << "Coordenada X: " << C1->getX() << endl;
-    cout << "Coordenada Y: " << C1->getY() << endl;
-
-    //system("sleep 2");
+    cout << "El valor del segmento es: " << S1.largoSegmento() << endl;
+    system("sleep 2");
     return 0;
 }
