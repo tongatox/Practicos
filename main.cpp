@@ -18,4 +18,5 @@ int main()
     cout << "El valor del segmento es: " << S1.largoSegmento() << endl;
     system("sleep 2");
     return 0;
+    
 }
